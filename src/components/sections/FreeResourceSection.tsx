@@ -3,6 +3,7 @@ import { MagneticButton } from "../MagneticButton";
 import { Download } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
+import { publicAssetUrl } from "@/lib/publicAssetUrl";
 
 export const FreeResourceSection = () => {
   const [email, setEmail] = useState("");
@@ -53,7 +54,7 @@ export const FreeResourceSection = () => {
               <div className="flex justify-center lg:justify-end">
                 <div className="w-full max-w-sm aspect-[3/4] bg-gradient-to-br from-brand-blue to-blue-900 rounded-3xl shadow-2xl p-8 flex flex-col justify-between transform rotate-3 hover:rotate-0 transition-transform duration-500">
                   <div className="w-16 h-16 rounded-lg bg-white/20 backdrop-blur-sm flex items-center justify-center p-3">
-                    <img src="/logo.png" alt="Logo" className="w-full h-full object-contain" />
+                    <img src={publicAssetUrl("logo.png")} alt="Logo" className="w-full h-full object-contain" />
                   </div>
                   <div>
                     <div className="text-white/60 font-bold uppercase tracking-widest text-xs mb-2">Exclusive Guide</div>

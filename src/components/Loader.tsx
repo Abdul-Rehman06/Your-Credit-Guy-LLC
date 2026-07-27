@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
+import { publicAssetUrl } from "@/lib/publicAssetUrl";
 
 export const Loader = ({ onComplete }: { onComplete: () => void }) => {
   const [progress, setProgress] = useState(0);
@@ -33,7 +34,7 @@ export const Loader = ({ onComplete }: { onComplete: () => void }) => {
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="flex items-center justify-center gap-4"
         >
-          <img src="/logo.png" alt="Your Credit Guy" className="h-20 w-auto" />
+          <img src={publicAssetUrl("logo.png")} alt="Your Credit Guy" className="h-20 w-auto" />
         </motion.div>
       </div>
       

@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import { MagneticButton } from "./MagneticButton";
 import { ChevronDown, Phone, Menu, X } from "lucide-react";
 import { cn } from "../lib/utils";
+import { publicAssetUrl } from "@/lib/publicAssetUrl";
 
 export const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -46,7 +47,7 @@ export const Navbar = () => {
         <div className="container mx-auto px-6 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2 relative z-50">
             <img 
-              src="/logo.png" 
+              src={publicAssetUrl("logo.png")} 
               alt="Your Credit Guy" 
               className="h-14 w-auto transition-all duration-300"
             />

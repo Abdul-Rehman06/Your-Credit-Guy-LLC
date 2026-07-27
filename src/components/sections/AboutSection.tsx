@@ -2,6 +2,7 @@ import { ScrollReveal } from "../ScrollReveal";
 import { MagneticButton } from "../MagneticButton";
 
 import { Link } from "react-router-dom";
+import { publicAssetUrl } from "@/lib/publicAssetUrl";
 
 export const AboutSection = () => {
   return (
@@ -12,7 +13,7 @@ export const AboutSection = () => {
           <ScrollReveal direction="right" className="relative">
             <div className="relative w-full aspect-[4/5] rounded-[2.5rem] overflow-hidden shadow-2xl">
               <img 
-                src="\public\Kenneth.png" 
+                src={publicAssetUrl("Kenneth.png")} 
                 alt="Kenneth Jackson" 
                 className="w-full h-full object-cover"
               />

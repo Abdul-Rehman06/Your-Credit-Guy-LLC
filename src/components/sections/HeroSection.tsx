@@ -4,6 +4,7 @@ import { MagneticButton } from "../MagneticButton";
 import { Star, CheckCircle2 } from "lucide-react";
 import { useRef } from "react";
 import NeuralBackground from "../ui/flow-field-background";
+import { publicAssetUrl } from "@/lib/publicAssetUrl";
 
 export const HeroSection = () => {
   const ref = useRef(null);
@@ -14,8 +15,6 @@ export const HeroSection = () => {
   
   const y = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
   const opacity = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
-
-  const logos = ["MyScoreIQ", "ScoreMachine", "Experian", "Equifax", "TransUnion", "BBB"];
 
   return (
     <section ref={ref} className="relative min-h-screen flex flex-col justify-center pt-24 pb-12 overflow-hidden bg-brand-dark">
@@ -123,7 +122,7 @@ export const HeroSection = () => {
             {/* Replace with actual image of Kenneth Jackson */}
             <div className="relative w-full max-w-md aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl border border-white/10 backdrop-blur-sm bg-white/5">
               <img 
-                src="\public\Kenneth.png" 
+                src={publicAssetUrl("Kenneth.png")} 
                 alt="Kenneth Jackson" 
                 className="w-full h-full object-cover"
               />

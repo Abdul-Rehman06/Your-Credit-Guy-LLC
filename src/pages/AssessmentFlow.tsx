@@ -5,6 +5,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
 import { Helmet } from "react-helmet-async";
 import { MagneticButton } from "../components/MagneticButton";
+import { publicAssetUrl } from "@/lib/publicAssetUrl";
 
 const formSchema = z.object({
   firstName: z.string().min(2, "First name is required"),
@@ -48,7 +49,7 @@ export const AssessmentFlow = () => {
         {/* Logo */}
         <div className="flex justify-center mb-12">
           <a href="/" className="flex items-center gap-2">
-            <img src="/logo.png" alt="Your Credit Guy" className="h-14 w-auto" />
+            <img src={publicAssetUrl("logo.png")} alt="Your Credit Guy" className="h-14 w-auto" />
           </a>
         </div>
 

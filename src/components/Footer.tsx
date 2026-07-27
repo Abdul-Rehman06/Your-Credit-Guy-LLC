@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { publicAssetUrl } from "@/lib/publicAssetUrl";
 
 export const Footer = () => {
   return (
@@ -7,7 +8,7 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
           <div className="col-span-1 md:col-span-1">
             <div className="flex items-center gap-2 mb-6">
-              <img src="/logo.png" alt="Your Credit Guy" className="h-14 w-auto" />
+              <img src={publicAssetUrl("logo.png")} alt="Your Credit Guy" className="h-14 w-auto" />
             </div>
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs">
               Helping individuals and business owners strengthen their financial future through education, credit improvement, and funding guidance.

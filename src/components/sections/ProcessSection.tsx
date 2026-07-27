@@ -1,5 +1,6 @@
 import { ScrollReveal } from "../ScrollReveal";
 import { Check } from "lucide-react";
+import { publicAssetUrl } from "@/lib/publicAssetUrl";
 
 export const ProcessSection = () => {
   const checklist = [
@@ -20,7 +21,7 @@ export const ProcessSection = () => {
             <div className="absolute inset-0 bg-brand-blue/5 rounded-3xl transform -rotate-3 scale-105" />
             <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-square">
               <img 
-                src="/public/why-choose-us.png" 
+                src={publicAssetUrl("why-choose-us.png")} 
                 alt="Our Process in Action" 
                 className="w-full h-full object-cover"
               />
